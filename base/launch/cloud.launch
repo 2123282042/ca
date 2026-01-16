@@ -1,0 +1,8 @@
+<launch>
+    <rosparam file="$(find base)/config/config.yaml" />
+
+    <node pkg="base" type="send_cloud" name="send_cloud" output="screen" />
+
+    <node pkg="base" type="Cloud_Map.py" name="Cloud_Map"  output="screen"/>
+
+</launch>

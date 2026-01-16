@@ -1,0 +1,17 @@
+<launch>
+    <rosparam file="$(find base)/config/config.yaml" />
+
+    <node pkg="base" type="unlock" name="unlock" output="screen" />
+
+    <node pkg="base" type="offboard" name="offboard" output="screen" />
+ 
+ <!--  <node pkg="base" type="fix_path" name="fix_path" output="screen" /> -->
+
+    <node pkg="base" type="g2021" name="g2021" output="screen" />
+    
+    
+</launch>
+
+
+
+

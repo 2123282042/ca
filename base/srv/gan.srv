@@ -1,0 +1,5 @@
+# 请求 (Request)
+float32 x1       # 杆的X坐标
+float32 y1       # 杆的Y坐标
+---
+bool success

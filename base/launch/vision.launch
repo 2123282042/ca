@@ -1,0 +1,16 @@
+<launch>
+    <rosparam file="$(find base)/config/config.yaml" />
+    
+    <node pkg="base" type="green_detect.py" name="green_detect" output="screen" />
+
+    <node pkg="base" type="tiaoxingma.py" name="tiaoxingma" output="screen" />
+
+    <node pkg="base" type="jiguangbi.py" name="jiguangbi" output="screen" 
+      launch-prefix="sudo -E PYTHONPATH=$(env PYTHONPATH)"/>
+    
+
+</launch>
+
+
+
+
